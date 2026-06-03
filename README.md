@@ -17,6 +17,7 @@ O sistema analisa os dados coletados e dispara alertas no terminal para as segui
 3. **Executar Análise:** Verifica os dados ativos contra as regras de negócio.
 4. **Histórico das Leituras:** Exibe a lista completa de leituras registradas no sistema.
 5. **(Bônus) Simulação Contínua:** Módulo "secreto" (`Opção 99`) que gera dados aleatórios para os sensores em loop contínuo, simulando a telemetria ao vivo da nave.
+6. **(Bônus) Cores e Animações no Terminal:** Elementos visuais implementados para dar dinamismo à interface de linha de comando (CLI), facilitando a identificação rápida de anomalias nos sensores.
 
 ## Arquitetura e Padrões (Design Patterns)
 O código está com separação de responsabilidades nas seguintes camadas:
